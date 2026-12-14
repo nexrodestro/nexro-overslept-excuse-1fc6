@@ -26,4 +26,4 @@ cat /output/entry.txt
 
 Set `ENTRY_OUTPUT` to write somewhere else for a local check.
 No dependencies, no network, no randomness: every run produces
-the identical 83 bytes.
+the identical 81 bytes.
